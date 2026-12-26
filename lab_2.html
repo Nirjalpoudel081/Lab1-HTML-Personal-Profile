@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">    
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Lab 2</title>
+    </head>
+    <body>
+        <header>
+            <h1>Student Registration Portal</h1>
+            <p>Welcome to the Student Information System</p>
+        </header>
+        <nav>
+        <a href="#students">Student Records</a> |
+        <a href="#registration">Registration Form</a>
+    </nav>
+        <main>
+            <aside>
+    <h3>Registration Notice</h3>
+    <p>Please fill in all required fields correctly.</p>
+    <p>Make sure your email and phone number are valid.</p>
+</aside>
+            <h2>student information system </h2>
+            <section id="students">
+                <h3>Student Records</h3>
+                <p>Below is a list of students currently registered in the system:</p>
+            <table>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th rowspan="2">S.N.</th>
+                        <th rowspan="2">Name</th>
+                        <th rowspan="2">Roll No.</th>
+                        <th colspan="2">Academic Information</th>
+                    </tr>
+
+                    <tr>
+                        <th>Program</th>
+                        <th>Semester</th>
+                    </tr>
+                </thead>
+                </tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>kiran acharya</td>
+                        <td>81010481</td>
+                        <td>BSc Computer Science</td>
+                        <td>5th</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>mahesh sharma</td>
+                        <td>81010484</td>
+                        <td>BSc Information Technology</td>
+                        <td>3rd</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>manjil shrestha</td>
+                        <td>81010485</td>
+                        <td>BSc Software Engineering</td>
+                        <td>7th</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>prayash dahal</td>
+                        <td>81010495</td>
+                        <td>BSc Data Science</td>
+                        <td>5th</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>roshit thapa</td>
+                        <td>81010497</td>
+                        <td>BSc Cybersecurity</td>
+                        <td>3rd</td>
+                    </tr>
+                </tbody>
+            </table>
+            <hr>
+            <section id="registration">
+            <h2>Student Registration Form</h2>
+
+            <form action="#" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="rollno">Roll No.:</label>
+                <input type="text" id="rollno" name="rollno" required><br><br>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob" required>
+                <br><br>
+
+                <label>Gender:</label>
+
+                <input type="radio" id="male" name="gender"
+                       value="Male" required>
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender"
+                       value="Female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender"
+                       value="Other">
+                <label for="other">Other</label>
+                <br><br>
+
+                <label>Interests:</label>
+
+                <input type="checkbox" id="coding"
+                       name="interests" value="Coding">
+                <label for="coding">Coding</label>
+
+                <input type="checkbox" id="sports"
+                       name="interests" value="Sports">
+                <label for="sports">Sports</label>
+
+                <input type="checkbox" id="music"
+                       name="interests" value="Music">
+                <label for="music">Music</label>
+
+                <input type="checkbox" id="reading"
+                       name="interests" value="Reading">
+                <label for="reading">Reading</label>
+                <br><br>
+
+                <label for="address">Address:</label>
+                <br>
+
+                <textarea id="address" name="address"
+                          rows="4" cols="40"
+                          minlength="5"
+                          placeholder="Enter your address"
+                          required></textarea>
+                <br><br>
+
+                <label for="program">Program:</label>
+                <select id="program" name="program" required>
+                    <option value="">Select Program</option>
+                    <option value="BSc Computer Science">BSc Computer Science</option>
+                    <option value="BSc Information Technology">BSc Information Technology</option>
+                    <option value="BSc Software Engineering">BSc Software Engineering</option>
+                    <option value="BSc Data Science">BSc Data Science</option>
+                    <option value="BSc Cybersecurity">BSc Cybersecurity</option>
+                </select><br><br>
+
+                <label for="semester">Semester:</label>
+                <input type="number" id="semester" name="semester" min="1" max="8" required><br><br>
+
+                <input type="submit" value="Register">
+                <hr>
+               
+        </main>
+        <footer>
+            <p>&copy; 2024 Student Registration Portal. All rights reserved.</p>
+        </footer>
+
+    </body>
+</html>
